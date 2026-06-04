@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="MA Harapan Ilmu logo">
+  <rect width="180" height="180" rx="36" fill="#fff4d7"/>
+  <path d="M42 72l48-30 48 30-48 30z" fill="#263234"/>
+  <path d="M60 94v26c18 16 42 16 60 0V94" fill="#007f75"/>
+  <path d="M138 74v38" stroke="#e45f43" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="138" cy="116" r="8" fill="#e45f43"/>
+  <text x="90" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#263234">MH</text>
+</svg>

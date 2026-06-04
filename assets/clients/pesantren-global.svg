@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="Pesantren Global logo">
+  <rect width="180" height="180" rx="36" fill="#eef4f2"/>
+  <circle cx="90" cy="78" r="44" fill="#8fd3c7"/>
+  <path d="M52 78h76M90 34c16 15 24 29 24 44s-8 29-24 44c-16-15-24-29-24-44s8-29 24-44z" fill="none" stroke="#007f75" stroke-width="8"/>
+  <path d="M122 42c-20-8-42-2-56 14" stroke="#f5b841" stroke-width="8" stroke-linecap="round"/>
+  <text x="90" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#263234">PG</text>
+</svg>

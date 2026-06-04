@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="SMA Al-Syifa logo">
+  <rect width="180" height="180" rx="36" fill="#f7faf9"/>
+  <circle cx="90" cy="82" r="48" fill="#007f75"/>
+  <path d="M108 52a36 36 0 1 0 0 60 44 44 0 1 1 0-60z" fill="#fff"/>
+  <path d="M120 91l10 8 12-18" stroke="#f5b841" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="90" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#263234">AS</text>
+</svg>

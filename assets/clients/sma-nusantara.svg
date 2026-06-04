@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="SMA Nusantara logo">
+  <rect width="180" height="180" rx="36" fill="#eaf5f3"/>
+  <circle cx="90" cy="78" r="42" fill="#007f75"/>
+  <path d="M54 92l36-54 36 54H98v38H82V92z" fill="#fff"/>
+  <path d="M52 134h76" stroke="#f5b841" stroke-width="10" stroke-linecap="round"/>
+  <text x="90" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#263234">SN</text>
+</svg>

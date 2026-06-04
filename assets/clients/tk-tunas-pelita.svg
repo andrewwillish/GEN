@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="TK Tunas Pelita logo">
+  <rect width="180" height="180" rx="36" fill="#eaf5f3"/>
+  <path d="M90 136V78" stroke="#007f75" stroke-width="12" stroke-linecap="round"/>
+  <path d="M90 82c-28-2-42-18-42-42 28 2 42 18 42 42z" fill="#8fd3c7"/>
+  <path d="M90 82c28-2 42-18 42-42-28 2-42 18-42 42z" fill="#f5b841"/>
+  <circle cx="90" cy="54" r="14" fill="#e45f43"/>
+  <text x="90" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#263234">TP</text>
+</svg>

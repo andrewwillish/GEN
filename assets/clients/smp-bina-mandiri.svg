@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="SMP Bina Mandiri logo">
+  <rect width="180" height="180" rx="36" fill="#eef4f2"/>
+  <path d="M90 32l54 30v58l-54 30-54-30V62z" fill="#263234"/>
+  <path d="M62 76h56M62 96h56M62 116h38" stroke="#8fd3c7" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="128" cy="116" r="13" fill="#f5b841"/>
+  <text x="90" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#263234">BM</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="SD Citra Bangsa logo">
+  <rect width="180" height="180" rx="36" fill="#fff4d7"/>
+  <path d="M44 62c22-24 70-24 92 0v58c-22-18-70-18-92 0z" fill="#e45f43"/>
+  <path d="M54 70c18-14 54-14 72 0v38c-18-11-54-11-72 0z" fill="#fff"/>
+  <circle cx="90" cy="48" r="16" fill="#007f75"/>
+  <text x="90" y="154" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#263234">CB</text>
+</svg>

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GEN LMS School Admin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="index.html" aria-label="GEN LMS home">
+          <span class="brand-mark">u</span>
+          <span>
+            <strong>GEN LMS</strong>
+            <small>School admin</small>
+          </span>
+        </a>
+        <nav class="admin-menu" aria-label="School admin menu">
+          <button class="school-menu-item active" data-school-view="home" type="button">Home</button>
+          <button class="school-menu-item" data-school-view="materi" type="button">Materi</button>
+          <button class="school-menu-item" data-school-view="book" type="button">Book</button>
+          <button class="school-menu-item" data-school-view="users" type="button">Users</button>
+          <button class="school-menu-item" data-school-view="settings" type="button">User Settings</button>
+        </nav>
+        <div class="client-picker">
+          <label for="activeLearner">School preview</label>
+          <select id="activeLearner"></select>
+        </div>
+      </aside>
+
+      <main>
+        <section class="topbar">
+          <div>
+            <p class="eyebrow">School Admin</p>
+            <h1 id="schoolPageTitle">Home</h1>
+          </div>
+          <div class="topbar-actions">
+            <a class="ghost-button" href="login.html">Login</a>
+            <a class="primary-button" href="user.html">Preview user</a>
+          </div>
+        </section>
+
+        <section class="school-view active" data-school-panel="home">
+          <section class="hero-band learner-hero">
+            <img src="assets/learning-platform-banner.png" alt="" />
+            <div>
+              <p class="eyebrow">Client-level administration</p>
+              <h2 id="schoolHomeTitle">Manage users, classes, and school subscription usage.</h2>
+              <p>School admin only controls accounts, classes, and license usage under the selected school.</p>
+            </div>
+          </section>
+          <div class="analytics-grid" id="schoolAnalyticsGrid"></div>
+          <div class="dashboard-grid">
+            <article class="panel wide">
+              <div class="panel-heading">
+                <h3>Current user activity</h3>
+                <span class="badge">School scope</span>
+              </div>
+              <div class="insight-list" id="schoolActivityList"></div>
+            </article>
+            <article class="panel wide">
+              <div class="panel-heading">
+                <h3>License information</h3>
+                <span class="badge">Subscription</span>
+              </div>
+              <div class="insight-list" id="schoolLicenseList"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="school-view" data-school-panel="materi">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Materi</p>
+              <h2>Subscribed Materi licensed to this school</h2>
+            </div>
+          </div>
+          <div id="schoolMateriCards" class="course-grid"></div>
+        </section>
+
+        <section class="school-view" data-school-panel="book">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Book</p>
+              <h2>Subscribed PDF books licensed to this school</h2>
+            </div>
+          </div>
+          <div id="schoolBookCards" class="course-grid"></div>
+        </section>
+
+        <section class="school-view" data-school-panel="users">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Users</p>
+              <h2>Manage users and content access under this school</h2>
+            </div>
+          </div>
+          <section class="panel wide">
+            <div class="panel-heading">
+              <h3>User access matrix</h3>
+              <span class="badge">Teacher / Student</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>User</th>
+                    <th>Role</th>
+                    <th>Class</th>
+                    <th>Materi access</th>
+                    <th>Book access</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="schoolUserRows"></tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+
+        <section class="school-view" data-school-panel="settings">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">User Settings</p>
+              <h2>School information, address, security, and account settings</h2>
+            </div>
+          </div>
+          <div class="dashboard-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>School information</h3>
+                <span class="badge">Profile</span>
+              </div>
+              <form class="form-grid">
+                <label>School name<input id="schoolSettingName" type="text" /></label>
+                <label>Admin email<input id="schoolSettingEmail" type="email" /></label>
+                <label>Address<input id="schoolSettingAddress" type="text" value="Jl. Pendidikan No. 10, Jakarta" /></label>
+                <button class="primary-button" type="button">Save changes</button>
+              </form>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Password & security</h3>
+                <span class="badge">Account</span>
+              </div>
+              <form class="form-grid">
+                <label>Current password<input type="password" value="password" /></label>
+                <label>New password<input type="password" value="newpassword" /></label>
+                <label>Two-factor login<select><option>Enabled for school admins</option><option>Disabled</option></select></label>
+                <button class="ghost-button" type="button">Update security</button>
+              </form>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

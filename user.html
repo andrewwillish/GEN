@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GEN LMS User Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="index.html" aria-label="GEN LMS home">
+          <span class="brand-mark">u</span>
+          <span>
+            <strong>GEN LMS</strong>
+            <small>User portal</small>
+          </span>
+        </a>
+        <nav class="admin-menu" aria-label="User menu">
+          <button class="user-menu-item active" data-user-view="home" type="button">Home</button>
+          <button class="user-menu-item" data-user-view="materi" type="button">Materi</button>
+          <button class="user-menu-item" data-user-view="book" type="button">Book</button>
+          <button class="user-menu-item" data-user-view="settings" type="button">User Settings</button>
+        </nav>
+        <div class="client-picker">
+          <label for="activeLearner">Preview user</label>
+          <select id="activeLearner"></select>
+        </div>
+      </aside>
+
+      <main>
+        <section class="topbar">
+          <div>
+            <p class="eyebrow">User Portal</p>
+            <h1 id="userPageTitle">Home</h1>
+          </div>
+          <div class="topbar-actions">
+            <a class="ghost-button" href="login.html">Login</a>
+            <a class="primary-button" href="school-admin.html">School admin</a>
+          </div>
+        </section>
+
+        <section class="user-view active" data-user-panel="home">
+          <section class="hero-band learner-hero">
+            <img src="assets/learning-platform-banner.png" alt="" />
+            <div>
+              <p class="eyebrow">My Learning</p>
+              <h2 id="learnerTitle">Subscribed learning catalog</h2>
+              <div class="learner-summary" id="learnerSummary"></div>
+            </div>
+          </section>
+          <div class="analytics-grid" id="userAnalyticsGrid"></div>
+          <div class="dashboard-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Last opened</h3>
+                <span class="badge">Continue learning</span>
+              </div>
+              <div id="lastOpenedList" class="insight-list"></div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Current activity</h3>
+                <span class="badge">This week</span>
+              </div>
+              <div id="userActivityList" class="insight-list"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="user-view" data-user-panel="materi">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Materi</p>
+              <h2>Materi licensed to your school</h2>
+            </div>
+            <div class="filter-row">
+              <label>Jenjang<select id="materiGradeFilter"></select></label>
+              <label>Category<select id="materiCategoryFilter"></select></label>
+            </div>
+          </div>
+          <section id="scormPlayer" class="scorm-player hidden" aria-live="polite">
+            <div>
+              <p class="eyebrow">SCORM Player</p>
+              <h2 id="playerTitle">Course title</h2>
+              <p id="playerMeta">Runtime status</p>
+            </div>
+            <div class="player-progress">
+              <span id="playerProgressText">0%</span>
+              <div class="progress-track"><span id="playerProgressBar"></span></div>
+              <button class="primary-button" id="completeLesson" type="button">Mark complete</button>
+              <button class="ghost-button" id="closePlayer" type="button">Close</button>
+            </div>
+          </section>
+          <div id="learnerCatalog" class="course-grid learner-catalog"></div>
+        </section>
+
+        <section class="user-view" data-user-panel="book">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Book</p>
+              <h2>PDF library licensed to your school</h2>
+            </div>
+            <div class="filter-row">
+              <label>Jenjang<select id="bookGradeFilter"></select></label>
+              <label>Category<select id="bookCategoryFilter"></select></label>
+            </div>
+          </div>
+          <div id="learnerBookCatalog" class="course-grid learner-catalog"></div>
+        </section>
+
+        <section class="user-view" data-user-panel="settings">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">User Settings</p>
+              <h2>Manage account and password settings</h2>
+            </div>
+          </div>
+          <div class="dashboard-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Account profile</h3>
+                <span class="badge">User</span>
+              </div>
+              <form class="form-grid">
+                <label>Full name<input type="text" value="Alya Putri" /></label>
+                <label>Email<input type="email" value="siswa@smanusantara.sch.id" /></label>
+                <label>Class<select><option>SMP1-A</option><option>SMP1-B</option></select></label>
+                <button class="primary-button" type="button">Save profile</button>
+              </form>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Password</h3>
+                <span class="badge">Security</span>
+              </div>
+              <form class="form-grid">
+                <label>Current password<input type="password" value="password" /></label>
+                <label>New password<input type="password" value="newpassword" /></label>
+                <label>Login method<select><option>Gmail enabled</option><option>Email and password</option></select></label>
+                <button class="ghost-button" type="button">Change password</button>
+              </form>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="emptyStateTemplate">
+      <div class="empty-state">
+        <strong>No content available</strong>
+        <span>This client does not have an active entitlement for the selected filter.</span>
+      </div>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

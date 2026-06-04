@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Matematika Kontekstual SCORM cover</title>
+  <desc id="desc">E-learning cover with charts, equations, geometry, and interactive quiz shapes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#263234"/>
+      <stop offset="1" stop-color="#8fd3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="28" fill="url(#bg)"/>
+  <path d="M0 416c130-72 244-92 342-60s202 80 312 56 205-80 306-54v182H0z" fill="#007f75" opacity=".35"/>
+  <rect x="82" y="72" width="796" height="396" rx="30" fill="#fff" opacity=".94"/>
+  <rect x="130" y="122" width="276" height="202" rx="22" fill="#f7faf9" stroke="#dce5e3" stroke-width="5"/>
+  <path d="M168 280l58-68 54 40 82-96" fill="none" stroke="#007f75" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="168" cy="280" r="12" fill="#f5b841"/>
+  <circle cx="226" cy="212" r="12" fill="#f5b841"/>
+  <circle cx="280" cy="252" r="12" fill="#f5b841"/>
+  <circle cx="362" cy="156" r="12" fill="#f5b841"/>
+  <rect x="474" y="126" width="290" height="70" rx="18" fill="#263234"/>
+  <text x="506" y="173" fill="#fff" font-family="Arial, sans-serif" font-size="34" font-weight="800">3x + 4 = 19</text>
+  <polygon points="560,250 632,214 704,250 704,322 632,358 560,322" fill="#eaf5f3" stroke="#007f75" stroke-width="8"/>
+  <circle cx="778" cy="284" r="52" fill="#e45f43"/>
+  <text x="752" y="302" fill="#fff" font-family="Arial, sans-serif" font-size="54" font-weight="800">?</text>
+  <rect x="130" y="378" width="178" height="36" rx="18" fill="#f5b841"/>
+  <text x="330" y="414" fill="#172326" font-family="Arial, sans-serif" font-size="46" font-weight="800">MATEMATIKA KONTEKSTUAL</text>
+  <text x="330" y="450" fill="#007f75" font-family="Arial, sans-serif" font-size="22" font-weight="800">SCORM 2004</text>
+</svg>

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GEN LMS Admin Console</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="index.html" aria-label="GEN LMS home">
+          <span class="brand-mark">u</span>
+          <span>
+            <strong>GEN LMS</strong>
+            <small>System admin</small>
+          </span>
+        </a>
+        <nav class="admin-menu" aria-label="Admin menu">
+          <button class="admin-menu-item active" data-admin-view="home" type="button">Admin Home</button>
+          <button class="admin-menu-item" data-admin-view="clients" type="button">Client</button>
+          <button class="admin-menu-item" data-admin-view="scorm" type="button">SCORM Library</button>
+          <button class="admin-menu-item" data-admin-view="library" type="button">Perpustakaan Library</button>
+          <button class="admin-menu-item" data-admin-view="taxonomy" type="button">Manage Grade & Category</button>
+          <button class="admin-menu-item" data-admin-view="logs" type="button">Log</button>
+        </nav>
+      </aside>
+
+      <main>
+        <section class="topbar">
+          <div>
+            <p class="eyebrow">Admin Console</p>
+            <h1 id="adminPageTitle">Admin Home</h1>
+          </div>
+          <div class="topbar-actions">
+            <a class="ghost-button" href="index.html">Landing page</a>
+            <button class="ghost-button" id="resetData" type="button">Reset data</button>
+          </div>
+        </section>
+
+        <section class="admin-view active" data-admin-panel="home">
+          <div class="analytics-grid" id="analyticsGrid"></div>
+          <div class="dashboard-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Subscription health</h3>
+                <span class="badge">Today</span>
+              </div>
+              <div id="subscriptionHealth" class="insight-list"></div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Recent admin activity</h3>
+                <span class="badge">System log</span>
+              </div>
+              <div id="recentLogs" class="insight-list"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="admin-view" data-admin-panel="clients">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Client</p>
+              <h2>Master client, sub-client accounts, and subscription licenses</h2>
+            </div>
+          </div>
+          <div class="admin-grid">
+            <section class="panel assignment-panel">
+              <div class="panel-heading">
+                <h3>Register client</h3>
+                <span class="badge">Mock CRUD</span>
+              </div>
+              <form id="clientForm" class="form-grid">
+                <label>School / organization name<input id="newClientName" type="text" value="Sekolah Pelita Bangsa" /></label>
+                <label>Segment<input id="newClientIndustry" type="text" value="School" /></label>
+                <label>Total users<input id="newClientUsers" type="number" min="1" value="250" /></label>
+                <button class="primary-button full" type="submit">Register client</button>
+              </form>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Client records</h3>
+                <span id="clientRecordCount" class="badge">0 clients</span>
+              </div>
+              <div id="clientManagementCards" class="client-grid"></div>
+            </section>
+          </div>
+
+          <section class="panel wide admin-section-gap" id="assignmentPanel">
+            <div class="panel-heading">
+              <h3>Manage subscription license</h3>
+              <span class="badge">Materi / PDF access</span>
+            </div>
+            <form id="assignmentForm" class="license-form">
+              <label>Client<select id="clientSelect" required></select></label>
+              <label>Grant type
+                <select id="grantType" required>
+                  <option value="package">Materi package</option>
+                  <option value="course">Single Materi</option>
+                  <option value="book">Single PDF book</option>
+                </select>
+              </label>
+              <label id="packageField">Package<select id="packageSelect"></select></label>
+              <label id="courseField" class="hidden">Materi<select id="courseSelect"></select></label>
+              <label id="bookField" class="hidden">PDF book<select id="bookSelect"></select></label>
+              <label>Start date<input id="startDate" type="date" required /></label>
+              <label>End date<input id="endDate" type="date" required /></label>
+              <label>Seats<input id="seatCount" type="number" min="1" step="1" value="100" required /></label>
+              <button class="primary-button" type="submit">Assign license</button>
+            </form>
+          </section>
+
+          <section class="panel wide admin-section-gap">
+            <div class="panel-heading">
+              <h3>Active licenses</h3>
+              <span id="assignmentCount" class="badge">0 records</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Client</th>
+                    <th>Access</th>
+                    <th>Contents</th>
+                    <th>Window</th>
+                    <th>Seats</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="assignmentRows"></tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+
+        <section class="admin-view" data-admin-panel="scorm">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">SCORM Library</p>
+              <h2>Manage Materi, grade classification, and category tagging</h2>
+            </div>
+          </div>
+          <div id="courseCards" class="course-grid"></div>
+        </section>
+
+        <section class="admin-view" data-admin-panel="library">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Perpustakaan Library</p>
+              <h2>Manage PDF content, grade classification, and category tagging</h2>
+            </div>
+          </div>
+          <div id="bookCards" class="course-grid"></div>
+        </section>
+
+        <section class="admin-view" data-admin-panel="taxonomy">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Master Data</p>
+              <h2>Manage Grade (Jenjang) and Category</h2>
+            </div>
+          </div>
+          <div class="dashboard-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Registered jenjang</h3>
+                <span class="badge">Grade master</span>
+              </div>
+              <div id="gradeList" class="taxonomy-list"></div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Registered categories</h3>
+                <span class="badge">Tag master</span>
+              </div>
+              <div id="categoryList" class="taxonomy-list"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="admin-view" data-admin-panel="logs">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">System Log</p>
+              <h2>Master activity log for system admin audit</h2>
+            </div>
+          </div>
+          <section class="panel wide">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Actor</th>
+                    <th>Action</th>
+                    <th>Target</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="logRows"></tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

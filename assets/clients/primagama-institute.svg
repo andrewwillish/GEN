@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="Primagama Institute logo">
+  <rect width="180" height="180" rx="36" fill="#f7faf9"/>
+  <rect x="42" y="42" width="96" height="96" rx="22" fill="#263234"/>
+  <path d="M66 122V62h34c20 0 32 12 32 29s-12 29-32 29H82" fill="none" stroke="#8fd3c7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="130" cy="50" r="13" fill="#e45f43"/>
+  <text x="90" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#263234">PI</text>
+</svg>
